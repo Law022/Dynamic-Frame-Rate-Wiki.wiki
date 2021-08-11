@@ -2,6 +2,7 @@
 BEAUTIFUL DESOLATION     
 Chocobo's Mystery Dungeon EVERY BUDDY!     
 Clue  
+Commandos 2 - HD Remaster    
 Convoy     
 Crash Bandicoot™ N. Sane Trilogy     
 Crash™ Team Racing Nitro-Fueled    
