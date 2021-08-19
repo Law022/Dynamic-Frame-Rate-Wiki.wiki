@@ -41,7 +41,8 @@ Ori and the Will of the Wisps
 R-TYPE FINAL 2    
 Red Colony 2     
 Redout: Space Assault     
-Regalia: Of Men and Monarchs - Royal Edition      
+Regalia: Of Men and Monarchs - Royal Edition     
+Road 96       
 Robotech: The Macross Saga HD Edition    
 Snipperclips     
 Space Commander: War and Trade     
