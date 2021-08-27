@@ -35,6 +35,7 @@ Mario + Rabbids Kingdom Battle
 Merchant of the Skies (faster camera movement, Game seems normal speed)    
 Mistover    
 Monster Hunter Stories 2: Wings Of Ruin     
+Murder Mystery Machine        
 NEO: The World Ends with You (demo)    
 New Pokémon Snap       
 Ori and the Blind Forest: Definitive Edition    
