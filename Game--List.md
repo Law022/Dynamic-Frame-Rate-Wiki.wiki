@@ -22,7 +22,8 @@ Final Fantasy XV - Pocket Edition HD
 Fire Emblem: Three Houses (Locks to 60 with Unlimiter)     
 Fitness Boxing 2: Rhythm & Exercise    
 Floor Kids    
-Foreclosed       
+Foreclosed     
+Freddy Spaghetti 2         
 Ghosts 'n Goblins Resurrection    
 Gris    
 Hidden Folks    
