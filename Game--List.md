@@ -39,7 +39,7 @@ Monster Hunter Stories 2: Wings Of Ruin
 Murder Mystery Machine        
 NEO: The World Ends with You (demo)    
 New Pokémon Snap       
-No More Heroes 3
+No More Heroes 3         
 Ori and the Blind Forest: Definitive Edition    
 Ori and the Will of the Wisps     
 R-TYPE FINAL 2    
