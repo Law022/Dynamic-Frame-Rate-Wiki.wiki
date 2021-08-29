@@ -8,6 +8,7 @@ Commandos 2 - HD Remaster
 Convoy     
 Crash Bandicoot™ N. Sane Trilogy     
 Crash™ Team Racing Nitro-Fueled    
+Curious Cases         
 Cytus α    
 Deep Sky Derelicts - Definitive Edition    
 Diablo III: Eternal Collection     
