@@ -27,7 +27,8 @@ Fitness Boxing 2: Rhythm & Exercise
 Floor Kids    
 Foreclosed     
 Freddy Spaghetti 2         
-Ghosts 'n Goblins Resurrection    
+Ghosts 'n Goblins Resurrection        
+Golf Club Wasteland       
 Gris    
 Hidden Folks    
 Hidden Through Time    
