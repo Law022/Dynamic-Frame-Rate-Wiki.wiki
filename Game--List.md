@@ -2,7 +2,8 @@
 Ace Angler Nintendo Switch version         
 Arcaea           
 Axiom Verge 2    
-BEAUTIFUL DESOLATION     
+BEAUTIFUL DESOLATION       
+Big Rumble Boxing: Creed Champions         
 Chocobo's Mystery Dungeon EVERY BUDDY!     
 Clue  
 Commandos 2 - HD Remaster    
