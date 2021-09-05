@@ -13,7 +13,8 @@ Crash™ Team Racing Nitro-Fueled
 Curious Cases         
 Cytus α    
 Deep Sky Derelicts - Definitive Edition    
-Diablo III: Eternal Collection     
+Diablo III: Eternal Collection        
+Divinity Original Sin 2         
 Dragon Quest Builders 2     
 Dragon Quest XI S: Echoes of an Elusive Age - Definitive Edition     
 Eldrador Creatures    
