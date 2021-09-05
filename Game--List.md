@@ -63,17 +63,18 @@ Team Sonic Racing
 The Game Of Life 2    
 The Experiment: Escape Room
 The Station      
-THE TAKEOVER     
-TINY METAL: FULL METAL RUMBLE    
-Titanic Mystery     
-TRANSFORMERS: BATTLEGROUNDS    
-Turnip Boy Commits Tax Evasion    
-Ultrawings Flat    
-Valthirian Arc: Hero School Story     
-Warhammer Quest    
-Warhammer Quest 2    
-Windbound     
-World Of Final Fantasy - Maxima    
-Wrestledunk Sports       
-Zengeon      
+THE TAKEOVER       
+Thief Simulator            
+TINY METAL: FULL METAL RUMBLE           
+Titanic Mystery          
+TRANSFORMERS: BATTLEGROUNDS         
+Turnip Boy Commits Tax Evasion         
+Ultrawings Flat          
+Valthirian Arc: Hero School Story         
+Warhammer Quest          
+Warhammer Quest 2         
+Windbound          
+World Of Final Fantasy - Maxima      
+Wrestledunk Sports          
+Zengeon          
 
