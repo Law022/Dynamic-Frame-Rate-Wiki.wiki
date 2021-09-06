@@ -39,7 +39,8 @@ Lovers in a Dangerous Spacetime
 Mario + Rabbids Kingdom Battle     
 Merchant of the Skies (faster camera movement, Game seems normal speed)    
 Mistover    
-Monster Hunter Stories 2: Wings Of Ruin     
+Monster Hunter Stories 2: Wings Of Ruin         
+Ms. Splosion Man
 Murder Mystery Machine        
 NEO: The World Ends with You (demo)    
 New Pokémon Snap       
