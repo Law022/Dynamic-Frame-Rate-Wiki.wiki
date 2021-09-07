@@ -2,7 +2,8 @@
 Ace Angler Nintendo Switch version         
 Arcaea           
 Axiom Verge        
-Axiom Verge 2    
+Axiom Verge 2        
+Baldo The guardian owls         
 BEAUTIFUL DESOLATION       
 Big Rumble Boxing: Creed Champions         
 Chocobo's Mystery Dungeon EVERY BUDDY!     
