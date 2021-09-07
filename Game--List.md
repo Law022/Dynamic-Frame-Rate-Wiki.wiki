@@ -55,7 +55,8 @@ Redout: Space Assault
 Regalia: Of Men and Monarchs - Royal Edition     
 Road 96       
 Robotech: The Macross Saga HD Edition     
-Rune Factory 5      
+Rune Factory 5         
+Slime Rancher: Plortable Edition         
 Snipperclips       
 Sonic Colours: Ultimate          
 Space Commander: War and Trade     
