@@ -36,9 +36,9 @@ Gris
 Hidden Folks    
 Hidden Through Time    
 Hollow Knight   
-Hungry Shark® World     
-Lovers in a Dangerous Spacetime         
-King's Bounty II        
+Hungry Shark® World        
+King's Bounty II         
+Lovers in a Dangerous Spacetime                 
 Mario + Rabbids Kingdom Battle     
 Merchant of the Skies (faster camera movement, Game seems normal speed)    
 Mistover    
