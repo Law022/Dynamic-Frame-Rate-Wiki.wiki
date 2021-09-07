@@ -63,7 +63,9 @@ Sonic Colours: Ultimate
 Space Commander: War and Trade     
 Star Renegades        
 Stranded Deep              
-Subdivision Infinity DX  (Unknown as i can't reach the native framerate of 60 but game seems full speed under 60)      
+Subdivision Infinity DX  (Unknown as i can't reach the native framerate of 60 but game seems full speed under 60)         
+Subnautica        
+Subnautica Below Zero          
 Super Monkey Ball: Banana Blitz HD    
 Team Sonic Racing    
 The Game Of Life 2    
