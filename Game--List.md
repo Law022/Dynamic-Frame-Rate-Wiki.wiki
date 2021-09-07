@@ -66,6 +66,7 @@ Stranded Deep
 Subdivision Infinity DX  (Unknown as i can't reach the native framerate of 60 but game seems full speed under 60)         
 Subnautica        
 Subnautica Below Zero          
+Sunless Skies          
 Super Monkey Ball: Banana Blitz HD    
 Team Sonic Racing    
 The Game Of Life 2    
