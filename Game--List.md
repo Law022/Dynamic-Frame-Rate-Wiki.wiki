@@ -58,7 +58,8 @@ Rune Factory 5
 Snipperclips       
 Sonic Colours: Ultimate          
 Space Commander: War and Trade     
-Star Renegades     
+Star Renegades        
+Stranded Deep              
 Subdivision Infinity DX  (Unknown as i can't reach the native framerate of 60 but game seems full speed under 60)      
 Super Monkey Ball: Banana Blitz HD    
 Team Sonic Racing    
