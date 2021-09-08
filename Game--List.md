@@ -36,7 +36,8 @@ Golf Club Wasteland
 Gris    
 Hidden Folks    
 Hidden Through Time    
-Hollow Knight   
+Hollow Knight        
+Holy Potatoes! A Weapon Shop?!           
 Hungry Shark® World        
 King's Bounty II         
 Lovers in a Dangerous Spacetime                 
