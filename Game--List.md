@@ -15,7 +15,8 @@ Convoy
 Crash Bandicoot™ N. Sane Trilogy     
 Crash™ Team Racing Nitro-Fueled    
 Curious Cases         
-Cytus α    
+Cytus α         
+Dark Quest 2          
 Deep Sky Derelicts - Definitive Edition    
 Diablo III: Eternal Collection        
 Divinity Original Sin 2         
