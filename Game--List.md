@@ -55,7 +55,8 @@ NEO: The World Ends with You (demo)
 New Pokémon Snap       
 No More Heroes 3         
 Ori and the Blind Forest: Definitive Edition    
-Ori and the Will of the Wisps     
+Ori and the Will of the Wisps         
+Overcooked 2       
 R-TYPE FINAL 2    
 Red Colony 2     
 Redout: Space Assault     
