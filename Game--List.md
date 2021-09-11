@@ -51,7 +51,7 @@ Mistover
 Monster Hunter Stories 2: Wings Of Ruin         
 Ms. Splosion Man       
 Murder Mystery Machine        
-NEO: The World Ends with You (demo)    
+NEO: The World Ends with You               
 New Pokémon Snap       
 No More Heroes 3         
 Ori and the Blind Forest: Definitive Edition    
