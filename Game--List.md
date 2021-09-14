@@ -66,7 +66,8 @@ Road 96
 Robotech: The Macross Saga HD Edition     
 Rune Factory 5         
 Slime Rancher: Plortable Edition         
-Snipperclips       
+Snipperclips          
+SnowRunner           
 Sonic Colours: Ultimate          
 Space Commander: War and Trade     
 Star Renegades        
