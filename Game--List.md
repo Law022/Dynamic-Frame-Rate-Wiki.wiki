@@ -27,7 +27,8 @@ Eldrador Creatures
 Empire Invasion    
 Escape First 3    
 Escape Game Fort Boyard    
-Eldest Souls    
+Eldest Souls         
+Enter the Gungeon         
 Final Fantasy XV - Pocket Edition HD    
 Fire Emblem: Three Houses (Locks to 60 with Unlimiter)     
 Fitness Boxing 2: Rhythm & Exercise    
