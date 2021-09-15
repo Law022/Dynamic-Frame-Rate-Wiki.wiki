@@ -14,7 +14,8 @@ Commandos 2 - HD Remaster
 Conarium       
 Convoy     
 Crash Bandicoot™ N. Sane Trilogy     
-Crash™ Team Racing Nitro-Fueled    
+Crash™ Team Racing Nitro-Fueled         
+Cruis'n Blast          
 Curious Cases         
 Cytus α         
 Dark Quest 2          
