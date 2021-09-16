@@ -55,7 +55,8 @@ Monster Hunter Stories 2: Wings Of Ruin
 Ms. Splosion Man       
 Murder Mystery Machine        
 NEO: The World Ends with You               
-New Pokémon Snap       
+New Pokémon Snap            
+Ni no Kuni II: Revenant Kingdom All In One Edition
 No More Heroes 3         
 Ori and the Blind Forest: Definitive Edition    
 Ori and the Will of the Wisps         
