@@ -56,7 +56,7 @@ Ms. Splosion Man
 Murder Mystery Machine        
 NEO: The World Ends with You               
 New Pokémon Snap            
-Ni no Kuni II: Revenant Kingdom All In One Edition
+Ni no Kuni II: Revenant Kingdom PRINCE’S EDITION
 No More Heroes 3         
 Ori and the Blind Forest: Definitive Edition    
 Ori and the Will of the Wisps         
