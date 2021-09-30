@@ -87,6 +87,7 @@ The Station
 THE TAKEOVER       
 Thief Simulator            
 TINY METAL: FULL METAL RUMBLE           
+Titan Chaser          
 Titanic Mystery          
 TRANSFORMERS: BATTLEGROUNDS         
 Turnip Boy Commits Tax Evasion          
