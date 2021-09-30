@@ -1,5 +1,6 @@
 #DRIVE    
-Ace Angler Nintendo Switch version         
+Ace Angler Nintendo Switch version            
+Actraiser Renaissance                
 Arcaea           
 Axiom Verge        
 Axiom Verge 2        
