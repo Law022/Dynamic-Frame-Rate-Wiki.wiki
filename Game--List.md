@@ -67,7 +67,8 @@ Overcooked 2
 R-TYPE FINAL 2    
 Red Colony 2     
 Redout: Space Assault     
-Regalia: Of Men and Monarchs - Royal Edition     
+Regalia: Of Men and Monarchs - Royal Edition        
+RiMS Racing              
 Road 96       
 Robotech: The Macross Saga HD Edition     
 Rune Factory 5         
