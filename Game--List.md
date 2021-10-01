@@ -46,6 +46,7 @@ Hidden Folks
 Hidden Through Time    
 Hollow Knight        
 Holy Potatoes! A Weapon Shop?!           
+HOT WHEELS UNLEASHED™                
 Hungry Shark® World        
 King's Bounty II         
 Lovers in a Dangerous Spacetime                 
