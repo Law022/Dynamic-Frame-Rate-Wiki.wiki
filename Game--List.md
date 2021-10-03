@@ -100,7 +100,8 @@ Ultrawings Flat
 Valthirian Arc: Hero School Story            
 Warhammer Age of Sigmar: Storm Ground                
 Warhammer Quest          
-Warhammer Quest 2         
+Warhammer Quest 2             
+Warp Frontier              
 Windbound          
 World Of Final Fantasy - Maxima      
 Wrestledunk Sports          
