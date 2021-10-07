@@ -53,7 +53,7 @@ Lovers in a Dangerous Spacetime
 Marble It Up!          
 Mario + Rabbids Kingdom Battle     
 Merchant of the Skies (faster camera movement, Game seems normal speed)          
-Metroid Dread            
+Metroid Dread (Map screen is faster and Cut Scenes are Locked to 30 game is fine)                           
 Mistover    
 Monster Hunter Stories 2: Wings Of Ruin         
 Ms. Splosion Man       
