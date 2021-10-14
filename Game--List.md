@@ -54,7 +54,8 @@ Marble It Up!
 Mario + Rabbids Kingdom Battle     
 Merchant of the Skies (faster camera movement, Game seems normal speed)          
 Metroid Dread (Map screen is faster and Cut Scenes are Locked to 30 game is fine)                           
-Mistover    
+Mistover      
+Monster Crown             
 Monster Hunter Stories 2: Wings Of Ruin         
 Ms. Splosion Man       
 Murder Mystery Machine        
