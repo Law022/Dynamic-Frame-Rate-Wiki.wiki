@@ -93,8 +93,9 @@ Subnautica Below Zero
 Sunless Skies          
 Super Monkey Ball: Banana Blitz HD    
 Team Sonic Racing            
-Tachyon Project             
-The Game Of Life 2    
+Tachyon Project                  
+Tetris® Effect: Connected                  
+The Game Of Life 2               
 The Experiment: Escape Room            
 The Station      
 THE TAKEOVER       
