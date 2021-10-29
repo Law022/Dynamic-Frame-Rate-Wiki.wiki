@@ -102,7 +102,8 @@ THE TAKEOVER
 Thief Simulator            
 TINY METAL: FULL METAL RUMBLE           
 Titan Chaser          
-Titanic Mystery          
+Titanic Mystery         
+Trailblazers                  
 TRANSFORMERS: BATTLEGROUNDS         
 Turnip Boy Commits Tax Evasion          
 UltraAge         
