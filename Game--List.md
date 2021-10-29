@@ -51,7 +51,9 @@ Holy Potatoes! A Weapon Shop?!
 HOT WHEELS UNLEASHED™                
 Hungry Shark® World           
 KINGDOM HEARTS Melody of Memory              
-King's Bounty II         
+King's Bounty II                  
+Little Nightmares™ Complete Edition                       
+Little Nightmares II                      
 Lovers in a Dangerous Spacetime                 
 Marble It Up!          
 Mario + Rabbids Kingdom Battle     
