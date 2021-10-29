@@ -2,6 +2,7 @@
 Ace Angler Nintendo Switch version            
 Actraiser Renaissance                
 Aeon Must Die!                     
+Alex Kidd in Miracle World DX                       
 ANIMUS: Revenant               
 Arcaea                
 Axiom Verge        
