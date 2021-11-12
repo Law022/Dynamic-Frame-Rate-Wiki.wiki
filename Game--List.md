@@ -44,7 +44,8 @@ Freddy Spaghetti 2
 Ghosts 'n Goblins Resurrection        
 Golf Club Wasteland           
 Grey Skies: A War of the Worlds Story        
-Gris    
+Gris        
+Hatsune Miku: Project Diva Megamix                   
 Hidden Folks    
 Hidden Through Time    
 Hollow Knight        
