@@ -81,7 +81,8 @@ Regalia: Of Men and Monarchs - Royal Edition
 RiMS Racing              
 Road 96       
 Robotech: The Macross Saga HD Edition     
-Rune Factory 5         
+Rune Factory 5             
+Shin Megami Tensei V                 
 Slime Rancher: Plortable Edition         
 Snipperclips          
 SnowRunner           
