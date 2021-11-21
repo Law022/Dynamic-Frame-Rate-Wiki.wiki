@@ -75,7 +75,7 @@ Ori and the Blind Forest: Definitive Edition
 Ori and the Will of the Wisps         
 Overcooked 2            
 Pokémon Brilliant Diamond                     
-Pokémon Shining Pearl
+Pokémon Shining Pearl            
 R-TYPE FINAL 2    
 Red Colony 2     
 Redout: Space Assault     
