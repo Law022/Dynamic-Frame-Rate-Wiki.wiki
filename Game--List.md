@@ -25,7 +25,7 @@ Curious Cases
 [Cytus α](https://yuzu-emu.org/game/cytus-a/)                    
 Dark Quest 2          
 [Deep Sky Derelicts - Definitive Edition](https://yuzu-emu.org/game/deep-sky-derelicts-definitive-edition/)              
-Diablo III: Eternal Collection        
+[Diablo III: Eternal Collection](https://yuzu-emu.org/game/diablo-iii-eternal-collection/)              
 Divinity Original Sin 2         
 Dragon Quest Builders 2     
 Dragon Quest XI S: Echoes of an Elusive Age - Definitive Edition     
