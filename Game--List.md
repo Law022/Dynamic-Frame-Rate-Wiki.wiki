@@ -14,7 +14,7 @@ BEAUTIFUL DESOLATION
 Big Rumble Boxing: Creed Champions             
 Cat2048            
 [Chocobo's Mystery Dungeon EVERY BUDDY!](https://yuzu-emu.org/game/chocobos-mystery-dungeon-every-buddy/)                 
-Clue  
+[Clue](https://yuzu-emu.org/game/clue-the-classic-mystery-game/)                           
 Commandos 2 - HD Remaster        
 Conarium       
 Convoy     
