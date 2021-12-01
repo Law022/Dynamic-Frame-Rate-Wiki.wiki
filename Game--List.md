@@ -5,7 +5,7 @@ Aeon Must Die!
 Alex Kidd in Miracle World DX                       
 ANIMUS: Revenant               
 Arcaea                
-Axiom Verge        
+[Axiom Verge](https://yuzu-emu.org/game/axiom-verge/)        
 Axiom Verge 2        
 Baldo The guardian owls            
 Battle Brothers          
