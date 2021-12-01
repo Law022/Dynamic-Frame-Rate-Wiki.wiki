@@ -8,7 +8,7 @@ Arcaea
 [Axiom Verge](https://yuzu-emu.org/game/axiom-verge/)        
 Axiom Verge 2        
 Baldo The guardian owls            
-Battle Brothers          
+[Battle Brothers](https://yuzu-emu.org/game/battle-brothers-a-turn-based-tactical-rpg/)          
 Battlezone Gold Edition             
 BEAUTIFUL DESOLATION       
 Big Rumble Boxing: Creed Champions             
