@@ -24,7 +24,7 @@ Cruis'n Blast
 Curious Cases         
 [Cytus α](https://yuzu-emu.org/game/cytus-a/)                    
 Dark Quest 2          
-Deep Sky Derelicts - Definitive Edition    
+[Deep Sky Derelicts - Definitive Edition](https://yuzu-emu.org/game/deep-sky-derelicts-definitive-edition/)              
 Diablo III: Eternal Collection        
 Divinity Original Sin 2         
 Dragon Quest Builders 2     
