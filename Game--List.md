@@ -34,7 +34,7 @@ Escape First 3
 Escape Game Fort Boyard    
 Eldest Souls         
 [Enter the Gungeon](https://yuzu-emu.org/game/enter-the-gungeon/)                
-Final Fantasy XV - Pocket Edition HD    
+[Final Fantasy XV - Pocket Edition HD](https://yuzu-emu.org/game/final-fantasy-xv-pocket-edition-hd/)               
 Fire Emblem: Three Houses (Locks to 60 with Unlimiter)     
 Fitness Boxing 2: Rhythm & Exercise    
 Floor Kids    
