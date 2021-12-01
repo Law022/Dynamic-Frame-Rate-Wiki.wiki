@@ -19,7 +19,7 @@ Cat2048
 Conarium       
 Convoy     
 Crash Bandicoot™ N. Sane Trilogy     
-Crash™ Team Racing Nitro-Fueled         
+[Crash™ Team Racing Nitro-Fueled](https://yuzu-emu.org/game/crash-team-racing-nitro-fueled/)               
 Cruis'n Blast          
 Curious Cases         
 Cytus α         
