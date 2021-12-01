@@ -13,7 +13,7 @@ Baldo The guardian owls
 BEAUTIFUL DESOLATION       
 Big Rumble Boxing: Creed Champions             
 Cat2048            
-Chocobo's Mystery Dungeon EVERY BUDDY!     
+[Chocobo's Mystery Dungeon EVERY BUDDY!](https://yuzu-emu.org/game/chocobos-mystery-dungeon-every-buddy/)                 
 Clue  
 Commandos 2 - HD Remaster        
 Conarium       
