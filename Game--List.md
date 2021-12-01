@@ -33,7 +33,7 @@ Empire Invasion
 Escape First 3    
 Escape Game Fort Boyard    
 Eldest Souls         
-Enter the Gungeon         
+[Enter the Gungeon](https://yuzu-emu.org/game/enter-the-gungeon/)                
 Final Fantasy XV - Pocket Edition HD    
 Fire Emblem: Three Houses (Locks to 60 with Unlimiter)     
 Fitness Boxing 2: Rhythm & Exercise    
