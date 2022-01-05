@@ -63,7 +63,8 @@ King's Bounty II
 Metroid Dread (Map screen is faster and Cut Scenes are Locked to 30 game is fine)                                   
 Mistover      
 Monster Crown             
-Monster Hunter Stories 2: Wings Of Ruin         
+Monster Hunter Stories 2: Wings Of Ruin              
+MouseBot: Escape from CatLab                        
 Ms. Splosion Man       
 Murder Mystery Machine        
 NEO: The World Ends with You               
