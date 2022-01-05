@@ -26,7 +26,8 @@ Curious Cases
 Dark Quest 2          
 [Deep Sky Derelicts - Definitive Edition](https://yuzu-emu.org/game/deep-sky-derelicts-definitive-edition/)              
 [Diablo III: Eternal Collection](https://yuzu-emu.org/game/diablo-iii-eternal-collection/)              
-[Divinity Original Sin 2](https://yuzu-emu.org/game/divinity-original-sin-2-definitive-edition/)                  [Dragon Quest Builders 2](https://yuzu-emu.org/game/dragon-quest-builders-2/)                
+[Divinity Original Sin 2](https://yuzu-emu.org/game/divinity-original-sin-2-definitive-edition/)                  
+[Dragon Quest Builders 2](https://yuzu-emu.org/game/dragon-quest-builders-2/)                
 [Dragon Quest XI S: Echoes of an Elusive Age - Definitive Edition](https://yuzu-emu.org/game/dragon-quest-r-xi-s-echoes-of-an-elusive-age-definitive-edition/)                      
 Eldrador Creatures    
 Empire Invasion    
