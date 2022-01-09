@@ -20,7 +20,7 @@ Baldo The guardian owls
 [Convoy](https://yuzu-emu.org/game/convoy-a-tactical-roguelike/)     
 Crash Bandicoot™ N. Sane Trilogy     
 [Crash™ Team Racing Nitro-Fueled](https://yuzu-emu.org/game/crash-team-racing-nitro-fueled/)               
-Cruis'n Blast          
+[Cruis'n Blast](https://yuzu-emu.org/game/cruisn-blast/)          
 Curious Cases         
 [Cytus α](https://yuzu-emu.org/game/cytus-a/)                    
 Dark Quest 2          
