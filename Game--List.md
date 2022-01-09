@@ -16,7 +16,7 @@ Baldo The guardian owls
 [Chocobo's Mystery Dungeon EVERY BUDDY!](https://yuzu-emu.org/game/chocobos-mystery-dungeon-every-buddy/)                 
 [Clue](https://yuzu-emu.org/game/clue-the-classic-mystery-game/)                           
 [Commandos 2 - HD Remaster](https://yuzu-emu.org/game/commandos-2-hd-remaster/)                  
-Conarium       
+[Conarium](https://yuzu-emu.org/game/conarium/)       
 Convoy     
 Crash Bandicoot™ N. Sane Trilogy     
 [Crash™ Team Racing Nitro-Fueled](https://yuzu-emu.org/game/crash-team-racing-nitro-fueled/)               
