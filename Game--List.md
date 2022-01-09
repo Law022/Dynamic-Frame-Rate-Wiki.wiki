@@ -60,7 +60,7 @@ Grey Skies: A War of the Worlds Story
 [Marble It Up!](https://yuzu-emu.org/game/marble-it-up/)          
 [Mario + Rabbids Kingdom Battle](https://yuzu-emu.org/game/mario-rabbids-kingdom-battle/)                  
 [Merchant of the Skies (faster camera movement, Game seems normal speed)](https://yuzu-emu.org/game/merchant-of-the-skies/)                 
-[Metroid Dread (Map screen is faster and Cut Scenes are Locked to 30 and counters are faster rest of the game is fine)](https://yuzu-emu.org/game/metroid-dread/)                                                    
+[Metroid Dread (Map screen is faster and Cut Scenes are Locked to 30 and counters are faster, The rest of the game is fine)](https://yuzu-emu.org/game/metroid-dread/)                                                    
 Mistover      
 Monster Crown             
 Monster Hunter Stories 2: Wings Of Ruin              
