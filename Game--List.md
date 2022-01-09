@@ -12,7 +12,7 @@ Baldo The guardian owls
 [Battlezone Gold Edition](https://yuzu-emu.org/game/battlezone-gold-edition/)                                          
 [BEAUTIFUL DESOLATION](https://yuzu-emu.org/game/beautiful-desolation/)            
 [Big Rumble Boxing: Creed Champions](https://yuzu-emu.org/game/big-rumble-boxing-creed-champions/)             
-Cat2048            
+[Cat2048](https://yuzu-emu.org/game/2048-cat/)               
 [Chocobo's Mystery Dungeon EVERY BUDDY!](https://yuzu-emu.org/game/chocobos-mystery-dungeon-every-buddy/)                 
 [Clue](https://yuzu-emu.org/game/clue-the-classic-mystery-game/)                           
 [Commandos 2 - HD Remaster](https://yuzu-emu.org/game/commandos-2-hd-remaster/)                  
