@@ -32,7 +32,7 @@ Crash Bandicoot™ N. Sane Trilogy
 [Eldrador Creatures](https://yuzu-emu.org/game/eldrador-r-creatures/)    
 [Empire Invasion](https://yuzu-emu.org/game/empire-invasion/)    
 [Escape First 3](https://yuzu-emu.org/game/escape-first-3/)    
-Escape Game Fort Boyard    
+[Escape Game Fort Boyard](https://yuzu-emu.org/game/escape-game-fort-boyard/)    
 Eldest Souls         
 [Enter the Gungeon](https://yuzu-emu.org/game/enter-the-gungeon/)                
 [Final Fantasy XV - Pocket Edition HD](https://yuzu-emu.org/game/final-fantasy-xv-pocket-edition-hd/)               
