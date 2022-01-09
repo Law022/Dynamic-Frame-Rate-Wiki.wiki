@@ -21,7 +21,7 @@ Baldo The guardian owls
 Crash Bandicoot™ N. Sane Trilogy     
 [Crash™ Team Racing Nitro-Fueled](https://yuzu-emu.org/game/crash-team-racing-nitro-fueled/)               
 [Cruis'n Blast](https://yuzu-emu.org/game/cruisn-blast/)          
-Curious Cases         
+[Curious Cases](https://yuzu-emu.org/game/curious-cases/)         
 [Cytus α](https://yuzu-emu.org/game/cytus-a/)                    
 Dark Quest 2          
 [Deep Sky Derelicts - Definitive Edition](https://yuzu-emu.org/game/deep-sky-derelicts-definitive-edition/)              
