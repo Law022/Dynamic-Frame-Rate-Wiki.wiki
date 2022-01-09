@@ -46,7 +46,7 @@ Freddy Spaghetti 2
 Grey Skies: A War of the Worlds Story        
 [Gris](https://yuzu-emu.org/game/gris/)            
 [Hatsune Miku: Project Diva Megamix](https://yuzu-emu.org/game/hatsune-miku-project-diva-mega-mix/)                   
-Hidden Folks    
+[Hidden Folks](https://yuzu-emu.org/game/hidden-folks/)    
 Hidden Through Time    
 [Hollow Knight](https://yuzu-emu.org/game/hollow-knight/)        
 [Holy Potatoes! A Weapon Shop?!](https://yuzu-emu.org/game/holy-potatoes-a-weapon-shop/)           
