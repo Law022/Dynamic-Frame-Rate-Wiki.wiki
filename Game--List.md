@@ -1,7 +1,7 @@
 [#DRIVE](https://yuzu-emu.org/game/drive/)    
 Ace Angler Nintendo Switch version            
 Actraiser Renaissance                
-Aeon Must Die!                     
+[Aeon Must Die!](https://yuzu-emu.org/game/aeon-must-die/)                                       
 Alex Kidd in Miracle World DX                       
 ANIMUS: Revenant               
 Arcaea                
