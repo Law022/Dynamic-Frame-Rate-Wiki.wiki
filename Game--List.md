@@ -23,7 +23,7 @@ Crash Bandicoot™ N. Sane Trilogy
 [Cruis'n Blast](https://yuzu-emu.org/game/cruisn-blast/)          
 [Curious Cases](https://yuzu-emu.org/game/curious-cases/)         
 [Cytus α](https://yuzu-emu.org/game/cytus-a/)                    
-Dark Quest 2          
+[Dark Quest 2](https://yuzu-emu.org/game/dark-quest-2/)          
 [Deep Sky Derelicts - Definitive Edition](https://yuzu-emu.org/game/deep-sky-derelicts-definitive-edition/)              
 [Diablo III: Eternal Collection](https://yuzu-emu.org/game/diablo-iii-eternal-collection/)              
 [Divinity Original Sin 2](https://yuzu-emu.org/game/divinity-original-sin-2-definitive-edition/)                  
