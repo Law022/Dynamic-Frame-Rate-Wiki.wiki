@@ -39,7 +39,7 @@ Eldest Souls
 [Fire Emblem: Three Houses (Locks to 60 with Unlimiter)](https://yuzu-emu.org/game/fire-emblem-three-houses/)          
 [Fitness Boxing 2: Rhythm & Exercise](https://yuzu-emu.org/game/fitness-boxing-2-rhythm-exercise/)              
 [Floor Kids](https://yuzu-emu.org/game/floor-kids/)    
-Foreclosed     
+[Foreclosed](https://yuzu-emu.org/game/foreclosed/)     
 Freddy Spaghetti 2         
 [Ghosts 'n Goblins Resurrection](https://yuzu-emu.org/game/ghosts-n-goblins-resurrection/)        
 Golf Club Wasteland           
