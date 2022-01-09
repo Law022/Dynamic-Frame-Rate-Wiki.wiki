@@ -3,7 +3,7 @@ Ace Angler Nintendo Switch version
 Actraiser Renaissance                
 [Aeon Must Die!](https://yuzu-emu.org/game/aeon-must-die/)                                       
 [Alex Kidd in Miracle World DX](https://yuzu-emu.org/game/alex-kidd-in-miracle-world-dx/)                       
-ANIMUS: Revenant               
+[ANIMUS: Revenant](https://yuzu-emu.org/game/animus-revenant/)               
 Arcaea                
 [Axiom Verge](https://yuzu-emu.org/game/axiom-verge/)        
 Axiom Verge 2        
