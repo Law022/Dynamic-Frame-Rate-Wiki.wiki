@@ -42,7 +42,7 @@ Eldest Souls
 [Foreclosed](https://yuzu-emu.org/game/foreclosed/)     
 Freddy Spaghetti 2         
 [Ghosts 'n Goblins Resurrection](https://yuzu-emu.org/game/ghosts-n-goblins-resurrection/)        
-Golf Club Wasteland           
+[Golf Club Wasteland](https://yuzu-emu.org/game/golf-club-wasteland/)           
 Grey Skies: A War of the Worlds Story        
 [Gris](https://yuzu-emu.org/game/gris/)            
 [Hatsune Miku: Project Diva Megamix](https://yuzu-emu.org/game/hatsune-miku-project-diva-mega-mix/)                   
