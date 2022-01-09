@@ -11,7 +11,7 @@ Baldo The guardian owls
 [Battle Brothers](https://yuzu-emu.org/game/battle-brothers-a-turn-based-tactical-rpg/)          
 [Battlezone Gold Edition](https://yuzu-emu.org/game/battlezone-gold-edition/)                                          
 [BEAUTIFUL DESOLATION](https://yuzu-emu.org/game/beautiful-desolation/)            
-Big Rumble Boxing: Creed Champions             
+[Big Rumble Boxing: Creed Champions](https://yuzu-emu.org/game/big-rumble-boxing-creed-champions/)             
 Cat2048            
 [Chocobo's Mystery Dungeon EVERY BUDDY!](https://yuzu-emu.org/game/chocobos-mystery-dungeon-every-buddy/)                 
 [Clue](https://yuzu-emu.org/game/clue-the-classic-mystery-game/)                           
