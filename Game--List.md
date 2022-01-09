@@ -17,7 +17,7 @@ Baldo The guardian owls
 [Clue](https://yuzu-emu.org/game/clue-the-classic-mystery-game/)                           
 [Commandos 2 - HD Remaster](https://yuzu-emu.org/game/commandos-2-hd-remaster/)                  
 [Conarium](https://yuzu-emu.org/game/conarium/)       
-Convoy     
+[Convoy](https://yuzu-emu.org/game/convoy-a-tactical-roguelike/)     
 Crash Bandicoot™ N. Sane Trilogy     
 [Crash™ Team Racing Nitro-Fueled](https://yuzu-emu.org/game/crash-team-racing-nitro-fueled/)               
 Cruis'n Blast          
