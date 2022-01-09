@@ -50,7 +50,7 @@ Grey Skies: A War of the Worlds Story
 [Hidden Through Time](https://yuzu-emu.org/game/hidden-through-time/)    
 [Hollow Knight](https://yuzu-emu.org/game/hollow-knight/)        
 [Holy Potatoes! A Weapon Shop?!](https://yuzu-emu.org/game/holy-potatoes-a-weapon-shop/)           
-HOT WHEELS UNLEASHED™                
+[HOT WHEELS UNLEASHED™](https://yuzu-emu.org/game/hot-wheels-unleashed/)                
 [Hungry Shark® World](https://yuzu-emu.org/game/hungry-shark-world/)           
 [KINGDOM HEARTS Melody of Memory](https://yuzu-emu.org/game/kingdom-hearts-melody-of-memory/)              
 King's Bounty II                  
