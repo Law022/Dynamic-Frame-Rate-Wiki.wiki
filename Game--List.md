@@ -31,7 +31,7 @@ Crash Bandicoot™ N. Sane Trilogy
 [Dragon Quest XI S: Echoes of an Elusive Age - Definitive Edition](https://yuzu-emu.org/game/dragon-quest-r-xi-s-echoes-of-an-elusive-age-definitive-edition/)                      
 [Eldrador Creatures](https://yuzu-emu.org/game/eldrador-r-creatures/)    
 [Empire Invasion](https://yuzu-emu.org/game/empire-invasion/)    
-Escape First 3    
+[Escape First 3](https://yuzu-emu.org/game/escape-first-3/)    
 Escape Game Fort Boyard    
 Eldest Souls         
 [Enter the Gungeon](https://yuzu-emu.org/game/enter-the-gungeon/)                
