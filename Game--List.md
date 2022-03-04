@@ -110,7 +110,8 @@ Tachyon Project
 [Titan Chaser](https://yuzu-emu.org/game/titan-chaser/)          
 [Titanic Mystery](https://yuzu-emu.org/game/1912-titanic-mystery/)         
 [Trailblazers](https://yuzu-emu.org/game/trailblazers/)                  
-[TRANSFORMERS: BATTLEGROUNDS](https://yuzu-emu.org/game/transformers-battlegrounds/)         
+[TRANSFORMERS: BATTLEGROUNDS](https://yuzu-emu.org/game/transformers-battlegrounds/)            
+TRIANGLE STRATEGY                     
 [Turnip Boy Commits Tax Evasion](https://yuzu-emu.org/game/turnip-boy-commits-tax-evasion/)             
 UltraAge         
 [Ultrawings Flat](https://yuzu-emu.org/game/ultrawings/)            
