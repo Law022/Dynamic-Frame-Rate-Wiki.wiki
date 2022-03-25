@@ -54,7 +54,8 @@ Grey Skies: A War of the Worlds Story
 [HOT WHEELS UNLEASHED™](https://yuzu-emu.org/game/hot-wheels-unleashed/)                
 [Hungry Shark® World](https://yuzu-emu.org/game/hungry-shark-world/)           
 [KINGDOM HEARTS Melody of Memory](https://yuzu-emu.org/game/kingdom-hearts-melody-of-memory/)              
-[King's Bounty II](https://yuzu-emu.org/game/kings-bounty-ii/)                  
+[King's Bounty II](https://yuzu-emu.org/game/kings-bounty-ii/)                       
+Little Friends Dogs and Cats                     
 [Little Nightmares™ Complete Edition](https://yuzu-emu.org/game/little-nightmares-complete-edition/)                       
 [Little Nightmares II](https://yuzu-emu.org/game/little-nightmares-ii/)                      
 [Lovers in a Dangerous Spacetime](https://yuzu-emu.org/game/lovers-in-a-dangerous-spacetime/)                 
