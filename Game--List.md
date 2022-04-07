@@ -105,6 +105,7 @@ Tachyon Project
 [Tetris® Effect: Connected](https://yuzu-emu.org/game/tetris-r-effect-connected/)                  
 [The Experiment: Escape Room](https://yuzu-emu.org/game/the-experiment-escape-room/)            
 [The Game Of Life 2](https://yuzu-emu.org/game/the-game-of-life-2/)                 
+THE HOUSE OF THE DEAD: Remake                     
 [The Station](https://yuzu-emu.org/game/the-station/)           
 [THE TAKEOVER](https://yuzu-emu.org/game/the-takeover/)          
 [Thief Simulator](https://yuzu-emu.org/game/thief-simulator/)               
