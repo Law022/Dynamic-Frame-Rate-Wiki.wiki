@@ -60,7 +60,8 @@ Little Friends Dogs and Cats
 [Little Nightmares II](https://yuzu-emu.org/game/little-nightmares-ii/)                      
 [Lovers in a Dangerous Spacetime](https://yuzu-emu.org/game/lovers-in-a-dangerous-spacetime/)                 
 [Marble It Up!](https://yuzu-emu.org/game/marble-it-up/)          
-[Mario + Rabbids Kingdom Battle](https://yuzu-emu.org/game/mario-rabbids-kingdom-battle/)                  
+[Mario + Rabbids Kingdom Battle](https://yuzu-emu.org/game/mario-rabbids-kingdom-battle/)                      
+Mech Mechanic Simulator                       
 [Merchant of the Skies (faster camera movement, Game seems normal speed)](https://yuzu-emu.org/game/merchant-of-the-skies/)                 
 [Metroid Dread (Map screen is faster and Cut Scenes are Locked to 30 and counters are faster, The rest of the game is fine)](https://yuzu-emu.org/game/metroid-dread/)                                                    
 Mistover      
