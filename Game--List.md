@@ -39,7 +39,8 @@ Eldest Souls
 Eternal Radiance                      
 [Final Fantasy XV - Pocket Edition HD](https://yuzu-emu.org/game/final-fantasy-xv-pocket-edition-hd/)               
 [Fire Emblem: Three Houses (Locks to 60 with Unlimiter)](https://yuzu-emu.org/game/fire-emblem-three-houses/)          
-[Fitness Boxing 2: Rhythm & Exercise](https://yuzu-emu.org/game/fitness-boxing-2-rhythm-exercise/)              
+[Fitness Boxing 2: Rhythm & Exercise](https://yuzu-emu.org/game/fitness-boxing-2-rhythm-exercise/)                  
+Flashback                          
 [Floor Kids](https://yuzu-emu.org/game/floor-kids/)    
 [Foreclosed](https://yuzu-emu.org/game/foreclosed/)     
 Freddy Spaghetti 2         
