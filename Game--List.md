@@ -85,7 +85,8 @@ Pokémon Shining Pearl
 [Red Colony 2](https://yuzu-emu.org/game/red-colony-2/)     
 Redout: Space Assault     
 [Regalia: Of Men and Monarchs - Royal Edition](https://yuzu-emu.org/game/regalia-of-men-and-monarchs-royal-edition/)        
-[RiMS Racing](https://yuzu-emu.org/game/rims-racing/)              
+[RiMS Racing](https://yuzu-emu.org/game/rims-racing/)                 
+Rise: Race The Future                                 
 [Road 96](https://yuzu-emu.org/game/road-96/)          
 [Robotech: The Macross Saga HD Edition](https://yuzu-emu.org/game/robotech-the-macross-saga-hd-edition/)         
 Rune Factory 5             
