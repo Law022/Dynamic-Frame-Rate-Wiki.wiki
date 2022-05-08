@@ -80,7 +80,7 @@ No More Heroes 3
 [Ori and the Blind Forest: Definitive Edition](https://yuzu-emu.org/game/ori-and-the-blind-forest-definitive-edition/)          
 [Ori and the Will of the Wisps](https://yuzu-emu.org/game/ori-and-the-will-of-the-wisps/)         
 [Overcooked 2](https://yuzu-emu.org/game/overcooked-2/)            
-[Pokémon Brilliant Diamond](NPC's move around faster)(https://yuzu-emu.org/game/pokemon-brilliant-diamond/)                     
+[Pokémon Brilliant Diamond]NPC's move around faster (https://yuzu-emu.org/game/pokemon-brilliant-diamond/)                     
 Pokémon Shining Pearl            
 [R-TYPE FINAL 2](https://yuzu-emu.org/game/r-type-r-final-2/)    
 [Red Colony 2](https://yuzu-emu.org/game/red-colony-2/)     
