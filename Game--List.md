@@ -95,7 +95,8 @@ Shin Megami Tensei V
 [Slime Rancher: Plortable Edition](https://yuzu-emu.org/game/slime-rancher-plortable-edition/)            
 [Snipperclips](https://yuzu-emu.org/game/snipperclips-cut-it-out-together/)          
 SnowRunner           
-[Sonic Colours: Ultimate](https://yuzu-emu.org/game/sonic-colors-ultimate/)          
+[Sonic Colours: Ultimate](https://yuzu-emu.org/game/sonic-colors-ultimate/)              
+Soundfall                                         
 [Space Commander: War and Trade](https://yuzu-emu.org/game/space-commander-war-and-trade/)     
 Star Renegades        
 Stranded Deep              
