@@ -29,7 +29,8 @@ Crash Bandicoot™ N. Sane Trilogy
 [Diablo III: Eternal Collection](https://yuzu-emu.org/game/diablo-iii-eternal-collection/)              
 [Divinity Original Sin 2](https://yuzu-emu.org/game/divinity-original-sin-2-definitive-edition/)                  
 [Dragon Quest Builders 2](https://yuzu-emu.org/game/dragon-quest-builders-2/)                
-[Dragon Quest XI S: Echoes of an Elusive Age - Definitive Edition](https://yuzu-emu.org/game/dragon-quest-r-xi-s-echoes-of-an-elusive-age-definitive-edition/)                      
+[Dragon Quest XI S: Echoes of an Elusive Age - Definitive Edition](https://yuzu-emu.org/game/dragon-quest-r-xi-s-echoes-of-an-elusive-age-definitive-edition/)                         
+Dead Cells                             
 [Eldrador Creatures](https://yuzu-emu.org/game/eldrador-r-creatures/)    
 [Empire Invasion](https://yuzu-emu.org/game/empire-invasion/)    
 [Escape First 3](https://yuzu-emu.org/game/escape-first-3/)    
