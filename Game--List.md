@@ -61,6 +61,7 @@ Grey Skies: A War of the Worlds Story
 Little Friends Dogs and Cats                     
 [Little Nightmares™ Complete Edition](https://yuzu-emu.org/game/little-nightmares-complete-edition/)                       
 [Little Nightmares II](https://yuzu-emu.org/game/little-nightmares-ii/)                      
+Live A Live                                               
 [Lovers in a Dangerous Spacetime](https://yuzu-emu.org/game/lovers-in-a-dangerous-spacetime/)                 
 [Marble It Up!](https://yuzu-emu.org/game/marble-it-up/)          
 [Mario + Rabbids Kingdom Battle](https://yuzu-emu.org/game/mario-rabbids-kingdom-battle/)                      
