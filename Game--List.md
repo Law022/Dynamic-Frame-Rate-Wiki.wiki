@@ -77,7 +77,8 @@ Ms. Splosion Man
 NEO: The World Ends with You               
 [New Pokémon Snap](https://yuzu-emu.org/game/new-pokemon-snap/)            
 [Ni no Kuni II: Revenant Kingdom PRINCE’S EDITION](https://yuzu-emu.org/game/ni-no-kuni-ii-revenant-kingdom-princes-edition/)              
-[Nickelodeon All-Star Brawl](https://yuzu-emu.org/game/nickelodeon-all-star-brawl/)            
+[Nickelodeon All-Star Brawl](https://yuzu-emu.org/game/nickelodeon-all-star-brawl/)               
+No Man's Sky                                 
 No More Heroes 3         
 [Ori and the Blind Forest: Definitive Edition](https://yuzu-emu.org/game/ori-and-the-blind-forest-definitive-edition/)          
 [Ori and the Will of the Wisps](https://yuzu-emu.org/game/ori-and-the-will-of-the-wisps/)         
