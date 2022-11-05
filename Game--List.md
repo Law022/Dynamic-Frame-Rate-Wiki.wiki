@@ -94,7 +94,8 @@ Rise: Race The Future
 [Road 96](https://yuzu-emu.org/game/road-96/)          
 [Robotech: The Macross Saga HD Edition](https://yuzu-emu.org/game/robotech-the-macross-saga-hd-edition/)         
 Rune Factory 5             
-Shin Megami Tensei V                 
+Shin Megami Tensei V                       
+Shootas, Blood and Teef                                                  
 [Slime Rancher: Plortable Edition](https://yuzu-emu.org/game/slime-rancher-plortable-edition/)            
 [Snipperclips](https://yuzu-emu.org/game/snipperclips-cut-it-out-together/)          
 SnowRunner           
