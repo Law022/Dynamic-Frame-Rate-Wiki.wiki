@@ -102,6 +102,7 @@ Shootas, Blood and Teef
 SnowRunner           
 [Sonic Colours: Ultimate](https://yuzu-emu.org/game/sonic-colors-ultimate/)              
 Soundfall                                         
+Space Blaze                                             
 [Space Commander: War and Trade](https://yuzu-emu.org/game/space-commander-war-and-trade/)     
 Star Renegades        
 Stranded Deep              
