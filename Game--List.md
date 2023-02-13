@@ -110,7 +110,8 @@ Stranded Deep
 [Subnautica](https://yuzu-emu.org/game/subnautica/)             
 [Subnautica Below Zero](https://yuzu-emu.org/game/subnautica-below-zero/)            
 [Sunless Skies](https://yuzu-emu.org/game/sunless-skies-sovereign-edition/)               
-[Super Monkey Ball: Banana Blitz HD](https://yuzu-emu.org/game/super-monkey-ball-banana-blitz-hd/)            
+[Super Monkey Ball: Banana Blitz HD](https://yuzu-emu.org/game/super-monkey-ball-banana-blitz-hd/)                    
+Surgeon Simulator CPR                                            
 [Team Sonic Racing](https://yuzu-emu.org/game/team-sonic-racing/)            
 Tachyon Project                  
 [Tetris® Effect: Connected](https://yuzu-emu.org/game/tetris-r-effect-connected/)                  
