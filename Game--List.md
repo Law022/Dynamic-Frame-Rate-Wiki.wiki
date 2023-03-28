@@ -68,7 +68,9 @@ Live A Live
 Mech Mechanic Simulator                       
 [Merchant of the Skies (faster camera movement, Game seems normal speed)](https://yuzu-emu.org/game/merchant-of-the-skies/)                 
 [Metroid Dread (Map screen is faster and Cut Scenes are Locked to 30 and counters are faster, The rest of the game is fine)](https://yuzu-emu.org/game/metroid-dread/)                                                    
-Mistover      
+Mistover             
+MLB® The Show™ 22                                            
+MLB® The Show™ 23                               
 [Monster Crown](https://yuzu-emu.org/game/monster-crown/)             
 [Monster Hunter Stories 2: Wings Of Ruin](https://yuzu-emu.org/game/monster-hunter-stories-2-wings-of-ruin/)              
 MouseBot: Escape from CatLab                        
