@@ -107,6 +107,7 @@ Soundfall
 Space Blaze                                             
 [Space Commander: War and Trade](https://yuzu-emu.org/game/space-commander-war-and-trade/)     
 Star Renegades        
+STAR WARS Episode I Racer                                         
 Stranded Deep              
 [Subdivision Infinity DX (Unknown as i can't reach the native framerate of 60 but game seems full speed under 60)](https://yuzu-emu.org/game/subdivision-infinity-dx/)         
 [Subnautica](https://yuzu-emu.org/game/subnautica/)             
