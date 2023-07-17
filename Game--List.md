@@ -67,7 +67,7 @@ Live A Live
 [Mario + Rabbids Kingdom Battle](https://yuzu-emu.org/game/mario-rabbids-kingdom-battle/)                      
 Mech Mechanic Simulator                       
 [Merchant of the Skies (faster camera movement, Game seems normal speed)](https://yuzu-emu.org/game/merchant-of-the-skies/)                 
-[Metroid Dread (Map screen is faster and Cut Scenes are Locked to 30 and counters are faster, The rest of the game is fine)](https://yuzu-emu.org/game/metroid-dread/)                                                    
+[Metroid Dread (Map screen is faster and Cut Scenes are Locked to 30 and counters are faster, When the framerate is too high, you may die when sliding under enemies that trigger a cinematic)](https://yuzu-emu.org/game/metroid-dread/)                                                    
 Mistover             
 MLB® The Show™ 22                                            
 MLB® The Show™ 23                               
