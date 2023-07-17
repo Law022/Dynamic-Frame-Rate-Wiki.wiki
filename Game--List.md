@@ -20,7 +20,7 @@ Blackwind
 [Conarium](https://yuzu-emu.org/game/conarium/)       
 [Convoy](https://yuzu-emu.org/game/convoy-a-tactical-roguelike/)     
 Crash Bandicoot™ N. Sane Trilogy     
-[Crash™ Team Racing Nitro-Fueled](https://yuzu-emu.org/game/crash-team-racing-nitro-fueled/)               
+[Crash™ Team Racing Nitro-Fueled(Kart acceleration is faster with higher FPS, giving an unfair competitive advantage)](https://yuzu-emu.org/game/crash-team-racing-nitro-fueled/)               
 [Cruis'n Blast](https://yuzu-emu.org/game/cruisn-blast/)          
 [Curious Cases](https://yuzu-emu.org/game/curious-cases/)         
 [Cytus α](https://yuzu-emu.org/game/cytus-a/)                    
@@ -47,7 +47,7 @@ Flashback
 Freddy Spaghetti 2         
 [Ghosts 'n Goblins Resurrection](https://yuzu-emu.org/game/ghosts-n-goblins-resurrection/)        
 [Golf Club Wasteland](https://yuzu-emu.org/game/golf-club-wasteland/)           
-Grey Skies: A War of the Worlds Story        
+Grey Skies A War of the Worlds Story        
 [Gris](https://yuzu-emu.org/game/gris/)            
 [Hatsune Miku: Project Diva Megamix](https://yuzu-emu.org/game/hatsune-miku-project-diva-mega-mix/)                   
 [Hidden Folks](https://yuzu-emu.org/game/hidden-folks/)    
